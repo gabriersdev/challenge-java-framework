@@ -39,8 +39,10 @@ O projeto foi inicializado através do **Spring Initializr** com o modelo de con
    ```bash
    mvn spring-boot:run
    ```choco
-   > NOTA: se o Maven não estiver instalado no seu ambiente, faça o download. Recomendo usar o Chocolatey: <https://community.chocolatey.org/packages/maven>
-3. A aplicação estará rodando na porta `8080`.
+
+> NOTA: se o Maven não estiver instalado no seu ambiente, faça o download. Recomendo usar o Chocolatey: <https://community.chocolatey.org/packages/maven>
+ 
+5. A aplicação estará rodando na porta `8080`.
 
 ## Utilização e Documentação da API
 
